@@ -1,1 +1,1 @@
-# Welcome to the PatziCoin Wiki!
+Welcome to the PatziBot Wiki!
